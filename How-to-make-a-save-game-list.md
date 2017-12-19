@@ -13,17 +13,22 @@ SaveNet2 save game lists have two main files. SaveDict.json and SaveNet2AppIcons
 SaveDict.json is what we will be editing in this step. First, let's go over how to enter a game into the file
 
 ```json
-"game0": {
-    "name": "Hovercraft: Takedown",
-    "imagefile": "hc.png",
-    "savedir": "/data/data/com.highscorehero.takedown/shared_prefs",
-    "packagename": "com.highscorehero.takedown",
-    "dumpsavepath": "/data/data/com.highscorehero.takedown/files/",
-    "savedirname": "files"
+{
+   "game0": {
+        "name": "Hovercraft: Takedown",
+        "imagefile": "hc.png",
+        "savedir": "/data/data/com.highscorehero.takedown/shared_prefs",
+        "packagename": "com.highscorehero.takedown",
+        "dumpsavepath": "/data/data/com.highscorehero.takedown/files/",
+        "savedirname": "files"
+    },
+...
 }
 ```
 This is an example save game entry into SaveDict.json, for Hovercraft: Takedown.
 Let's go over this line by line:
+
+```{``` The beginning of the game list.
 
 ```"game0": {``` : This is the title of the game object. It can be anything, but in this case it is the word game with the game number.
 
@@ -40,3 +45,10 @@ Let's go over this line by line:
 
 ```"savedirname": "files"```: This is the name of the directory where the saves should be dumped.
 
+```},``` The ending of the game object. In order for your JSON syntax to be valid, whenever there is another game object you MUST put the comma. Otherwise, you MUST omit the comma.
+
+```}``` The end of the game list.
+
+And there we go! That's the syntax to make a game list! All you need to do is change those values to suit your game and then you are done with editing SaveDict.json!
+
+## Step 3 - Adding the game icon to SaveNet2AppIcons.zip
