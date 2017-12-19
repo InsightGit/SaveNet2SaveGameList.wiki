@@ -1,0 +1,42 @@
+In this guide, you will learn how to make your own SaveNet2 game save list for use in backing up your save games from your Android device using SaveNet2, the save game manager for Android.
+
+No knowledge is needed, although some kind of JSON knowledge would be highly recommended.
+
+## Step 1 - Forking this repository
+![](https://i.imgur.com/unxCMMp.png)
+First, fork this GitHub repository by pressing the fork button as shown above.
+
+## Step 2 - Editing SaveDict.json
+
+SaveNet2 save game lists have two main files. SaveDict.json and SaveNet2AppIcons.zip.
+
+SaveDict.json is what we will be editing in this step. First, let's go over how to enter a game into the file
+
+```json
+"game0": {
+    "name": "Hovercraft: Takedown",
+    "imagefile": "hc.png",
+    "savedir": "/data/data/com.highscorehero.takedown/shared_prefs",
+    "packagename": "com.highscorehero.takedown",
+    "dumpsavepath": "/data/data/com.highscorehero.takedown/files/",
+    "savedirname": "files"
+}
+```
+This is an example save game entry into SaveDict.json, for Hovercraft: Takedown.
+Let's go over this line by line:
+
+```"game0": {``` : This is the title of the game object. It can be anything, but in this case it is the word game with the game number.
+
+```"name": "Hovercraft: Takedown",``` : This is the name of the game to display to the user that has the game in SaveNet2.
+
+```"imagefile": "hc.png",``` : This is the name of the game image file in SaveNet2AppIcons.zip that SaveNet2 will display alongside with the game name (we'll add this later).
+
+```"savedir": "/data/data/com.highscorehero.takedown/shared_prefs",``` : This is the absolute path to where this game keeps save games. This varies depending on game, but is usually either in /data/data/<packagename>/shared_prefs, /data/data/<packagename>/files, or somewhere in /sdcard/Android/data/<packagename>. Your mileage may vary in finding it though.
+
+```"packagename": "com.highscorehero.takedown",``` : The android package name of the game. This is used for game detection on whether a game exists on a device. This can easily be found through going to the game's Play Store page and finding the package in the link, as shown below.
+![](https://i.imgur.com/24IOX6W.jpg)
+
+```"dumpsavepath": "/data/data/com.highscorehero.takedown/files/",```: This is the directory of where to to copy the save to during when saves are being restored.
+
+```"savedirname": "files"```: This is the name of the directory where the saves should be dumped.
+
