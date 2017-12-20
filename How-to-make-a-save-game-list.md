@@ -73,4 +73,11 @@ Congrats! You now have enabled GitHub's web publishing feature and now can test 
 
 ## Step 5 - Testing archive with SaveNet2
 
-On your device, open SaveNet2 and go to Settings. Once you get to settings, 
+![](https://i.imgur.com/xTo63AP.png)
+On your device, open SaveNet2 and go to Settings. Once you get to settings, ensure that Disable downloading existing assets on start (may miss asset updates) is unchecked, and put in the text field next to Download link to repo <your GitHub username>.github.io/SaveNet2SaveGameList.(without the period), as shown above. 
+
+Then put those changes to effect by pressing the back button and restarting SaveNet2. If you did everything right, you should see that SaveNet2 loaded without error. If you messed up a step, you might see something like this:
+
+
+
+
