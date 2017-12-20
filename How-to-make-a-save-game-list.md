@@ -52,4 +52,14 @@ And there we go! That's the syntax to make a game list! All you need to do is ch
 
 ## Step 3 - Adding the game icon to SaveNet2AppIcons.zip
 
-Now remember that ```"imagefile": "hc.png",``` code in SaveDict.json? This is where it gets important. You have to get the game icon file into the SaveNet2AppIcons.zip file.
+Now remember that ```"imagefile": "hc.png",```  code in SaveDict.json? This is where it gets important. You have to get the game icon file into the SaveNet2AppIcons.zip file.
+
+In order to do this, first download the base SaveNet2AppIcons.zip file [here](https://github.com/InsightGit/SaveNet2SaveGameList/raw/master/SaveNet2AppIcons.zip).
+
+After which, using your OS's unzipper/zipper tool, add your image file with the EXACT name specified in the ```"imagefile": "hc.png",```-like code in the root of the archive, not inside ANY directories.
+
+And presto, you are now done with the two files!
+
+## Step 4 - Enabling GitHub Pages
+
+## Step 5 - Testing archive with SaveNet2
