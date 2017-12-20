@@ -61,5 +61,14 @@ After which, using your OS's unzipper/zipper tool, add your image file with the 
 And presto, you are now done with the two files!
 
 ## Step 4 - Enabling GitHub Pages
+![](https://i.imgur.com/JXSdeor.png)
+
+On the top bar of your now forked complete repository, click on Settings, as shown above.
+
+![](https://i.imgur.com/rnfj2OU.png)
+
+Now, scroll down to the GitHub Pages section of Settings. When you are there, under Source, click master branch and then click save, as shown above.
+
+Congrats! You now have enabled GitHub's web publishing feature and now can test your game save list with SaveNet2!
 
 ## Step 5 - Testing archive with SaveNet2
