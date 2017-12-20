@@ -35,7 +35,7 @@ Let's go over this line by line:
 
 ```"imagefile": "hc.png",``` : This is the name of the game image file in SaveNet2AppIcons.zip that SaveNet2 will display alongside with the game name (we'll add the image later, for now, just come up with a nice short image file name).
 
-```"savedir": "/data/data/com.highscorehero.takedown/shared_prefs",``` : This is the absolute path to where this game keeps save games. This varies depending on game, but is usually either in /data/data/<packagename>/shared_prefs, /data/data/<packagename>/files, or somewhere in /sdcard/Android/data/<packagename>. Your mileage may vary in finding it though.
+```"savedir": "/data/data/com.highscorehero.takedown/shared_prefs",``` : This is the absolute path to where this game keeps save games. This varies depending on game, but is usually either in /data/data/(packagename)/shared_prefs, /data/data/(packagename)/files, or somewhere in /sdcard/Android/data/(packagename). Your mileage may vary in finding it though.
 
 ```"packagename": "com.highscorehero.takedown",``` : The android package name of the game. This is used for game detection on whether a game exists on a device. This can easily be found through going to the game's Play Store page and finding the package in the link, as shown below.
 ![](https://i.imgur.com/24IOX6W.jpg)
@@ -77,7 +77,7 @@ Congrats! You now have enabled GitHub's web publishing feature and now can test 
 
 ![](https://i.imgur.com/xTo63AP.png)
 
-On your device, open SaveNet2 and go to Settings. Once you get to settings, ensure that Disable downloading existing assets on start (may miss asset updates) is unchecked, and put in the text field next to Download link to repo <your GitHub username>.github.io/SaveNet2SaveGameList.(without the period), as shown above. 
+On your device, open SaveNet2 and go to Settings. Once you get to settings, ensure that Disable downloading existing assets on start (may miss asset updates) is unchecked, and put in the text field next to Download link to repo (your GitHub username).github.io/SaveNet2SaveGameList.(without the period), as shown above. 
 
 Then put those changes to effect by pressing the back button and restarting SaveNet2. If you did everything right, you should see that SaveNet2 loaded without error. If you messed up a step, you might see something like below:
 
