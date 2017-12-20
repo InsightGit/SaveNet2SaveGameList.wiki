@@ -54,6 +54,8 @@ And there we go! That's the syntax to make a game list! All you need to do is ch
 
 Now remember that ```"imagefile": "hc.png",```  code in SaveDict.json? This is where it gets important. You have to get the game icon file into the SaveNet2AppIcons.zip file.
 
+Make sure the app icon is a good enough size that it will be seen on most devices (64x64 or 128x128 pixels should be good).
+
 In order to do this, first download the base SaveNet2AppIcons.zip file [here](https://github.com/InsightGit/SaveNet2SaveGameList/raw/master/SaveNet2AppIcons.zip).
 
 After which, using your OS's unzipper/zipper tool, add your image file with the EXACT name specified in the ```"imagefile": "hc.png",```-like code in the root of the archive, not inside ANY directories.
@@ -74,10 +76,12 @@ Congrats! You now have enabled GitHub's web publishing feature and now can test 
 ## Step 5 - Testing archive with SaveNet2
 
 ![](https://i.imgur.com/xTo63AP.png)
+
 On your device, open SaveNet2 and go to Settings. Once you get to settings, ensure that Disable downloading existing assets on start (may miss asset updates) is unchecked, and put in the text field next to Download link to repo <your GitHub username>.github.io/SaveNet2SaveGameList.(without the period), as shown above. 
 
-Then put those changes to effect by pressing the back button and restarting SaveNet2. If you did everything right, you should see that SaveNet2 loaded without error. If you messed up a step, you might see something like this:
+Then put those changes to effect by pressing the back button and restarting SaveNet2. If you did everything right, you should see that SaveNet2 loaded without error. If you messed up a step, you might see something like below:
+
+![](https://i.imgur.com/g1e1X4d.png)
 
 
-
-
+In that case, go back to Settings, set Download link to repo back to the default (infernostudios.me), and go back and see what you did wrong.
