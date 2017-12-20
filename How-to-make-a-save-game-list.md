@@ -72,3 +72,5 @@ Now, scroll down to the GitHub Pages section of Settings. When you are there, un
 Congrats! You now have enabled GitHub's web publishing feature and now can test your game save list with SaveNet2!
 
 ## Step 5 - Testing archive with SaveNet2
+
+On your device, open SaveNet2 and go to Settings. Once you get to settings, 
