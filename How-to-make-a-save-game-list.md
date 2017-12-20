@@ -22,7 +22,6 @@ SaveDict.json is what we will be editing in this step. First, let's go over how 
         "dumpsavepath": "/data/data/com.highscorehero.takedown/files/",
         "savedirname": "files"
     },
-...
 }
 ```
 This is an example save game entry into SaveDict.json, for Hovercraft: Takedown.
@@ -34,7 +33,7 @@ Let's go over this line by line:
 
 ```"name": "Hovercraft: Takedown",``` : This is the name of the game to display to the user that has the game in SaveNet2.
 
-```"imagefile": "hc.png",``` : This is the name of the game image file in SaveNet2AppIcons.zip that SaveNet2 will display alongside with the game name (we'll add this later).
+```"imagefile": "hc.png",``` : This is the name of the game image file in SaveNet2AppIcons.zip that SaveNet2 will display alongside with the game name (we'll add the image later, for now, just come up with a nice short image file name).
 
 ```"savedir": "/data/data/com.highscorehero.takedown/shared_prefs",``` : This is the absolute path to where this game keeps save games. This varies depending on game, but is usually either in /data/data/<packagename>/shared_prefs, /data/data/<packagename>/files, or somewhere in /sdcard/Android/data/<packagename>. Your mileage may vary in finding it though.
 
@@ -52,3 +51,5 @@ Let's go over this line by line:
 And there we go! That's the syntax to make a game list! All you need to do is change those values to suit your game and then you are done with editing SaveDict.json!
 
 ## Step 3 - Adding the game icon to SaveNet2AppIcons.zip
+
+Now remember that ```"imagefile": "hc.png",``` code in SaveDict.json? This is where it gets important. You have to get the game icon file into the SaveNet2AppIcons.zip file.
